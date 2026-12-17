@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: 'DM Sans', system-ui, sans-serif; background: #fcf4f1; color: #4b232b; }
+h1, h2, h3 { font-family: Fraunces, Georgia, serif; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); }
+h2 { font-size: clamp(1.7rem, 4vw, 2.6rem); }
+section, footer { padding: 48px max(20px, calc((100% - 960px) / 2)); }
+.topo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 16px max(20px, calc((100% - 960px) / 2)); background: #fff; }
+nav { display: flex; flex-wrap: wrap; gap: 16px; }
+a { color: inherit; }
+.branco { background: #fff; }
+.escuro { background: #4b232b; color: #fff; }
+.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+.card, .formulario, .painel { background: #fff; color: #4b232b; border: 1px solid #ead8d0; border-radius: 16px; padding: 22px; }
+.card img { width: 100%; border-radius: 10px; }
+.card em { color: #b8735a; font-size: 1.8rem; font-style: normal; }
+button, .botao { font: inherit; cursor: pointer; border: 1px solid #4b232b; border-radius: 99px; padding: 9px 18px; background: #4b232b; color: #fff; text-decoration: none; }
+button:disabled { opacity: .6; }
+.abas { display: flex; gap: 8px; margin-bottom: 20px; }
+.abas button { background: transparent; color: #4b232b; text-transform: capitalize; }
+.abas button[aria-pressed="true"] { background: #4b232b; color: #fff; }
+.formulario { max-width: 620px; display: grid; gap: 14px; }
+.dupla { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+label { display: grid; gap: 6px; font-size: .9rem; font-weight: 600; }
+input, select, textarea { font: inherit; width: 100%; padding: 10px; border: 1px solid #d9c4bb; border-radius: 10px; }
+.filtros { display: grid; grid-template-columns: 1fr 160px; gap: 10px; }
+.linha { display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 10px; align-items: center; padding: 14px 0; border-bottom: 1px solid #ead8d0; }
+.linha small { display: block; }
+.selo { justify-self: start; border-radius: 99px; padding: 4px 12px; font-size: .8rem; font-weight: 700; }
+.s0 { background: #f6ecdc; } .s1 { background: #fae5dc; } .s2 { background: #e5f0e5; } .s3 { background: #e9e6f4; }
+.ok { color: #256b35; } .erro { color: #b3261e; }
+@media (max-width: 600px) { .linha { grid-template-columns: 1fr 1fr; } .filtros { grid-template-columns: 1fr; } }
